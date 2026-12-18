@@ -86,9 +86,15 @@ Kaggle Competitions Expert: **4 silver / 2 bronze** (all team results).
 
 ## 🛠️ Tech
 
-[![Python](https://skillicons.dev/icons?i=python,pytorch,sklearn,pandas,numpy,matplotlib,git,linux,jupyter&theme=dark)](https://github.com/Zelin-Shen)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="42" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="42" alt="PyTorch" />
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" height="42" alt="scikit-learn" />
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" height="42" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="42" alt="Linux" />
+</p>
 
-**Python** · PyTorch · Transformers · PEFT / LoRA · scikit-learn · LightGBM · XGBoost · SHAP · NumPy · pandas · Git · Linux · Jupyter
+**Python** · PyTorch · Transformers · PEFT / LoRA · scikit-learn · LightGBM · XGBoost · SHAP · NumPy · pandas · Matplotlib · Git · Linux · Jupyter
 
 <br/>
 
