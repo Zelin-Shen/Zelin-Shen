@@ -5,7 +5,6 @@
 <br/>
 
 <a href="https://doi.org/10.1145/3777577.3777710"><img src="https://img.shields.io/badge/EI%20papers-2%20single--author-1F3A5F?style=flat-square" alt="2 single-author EI papers" /></a>
-<img src="https://img.shields.io/badge/IELTS-7.0-2DD4BF?style=flat-square" alt="IELTS 7.0" />
 
 </div>
 
