@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Zelin Shen — time-series forecasting, LLM fine-tuning, Kaggle Competitions Expert" width="100%" />
+<img src="assets/header.svg" alt="Zelin Shen — time-series forecasting and LLM fine-tuning" width="100%" />
 
 <br/>
 
-<a href="https://www.kaggle.com/zelinzl"><img src="https://img.shields.io/badge/Kaggle-Competitions%20Expert-20BEFF?style=flat-square" alt="Kaggle Competitions Expert" /></a>
 <a href="https://doi.org/10.1145/3777577.3777710"><img src="https://img.shields.io/badge/EI%20papers-2%20single--author-1F3A5F?style=flat-square" alt="2 single-author EI papers" /></a>
-<img src="https://img.shields.io/badge/Kaggle%20medals-4%20silver%20%7C%202%20bronze-CD7F32?style=flat-square" alt="4 silver, 2 bronze" />
 <img src="https://img.shields.io/badge/IELTS-7.0-2DD4BF?style=flat-square" alt="IELTS 7.0" />
 
 </div>
@@ -24,7 +22,6 @@
 <ul>
   <li>BEng in Intelligent Manufacturing Engineering, Tianjin University</li>
   <li>Two single-author EI-indexed conference papers on CGM blood-glucose prediction</li>
-  <li>Kaggle Competitions Expert: 4 silver / 2 bronze, best result <b>15th of 1,455</b> in ARC Prize 2025</li>
   <li>Completed the year-long Yufeng Program (NLP track) with an overall score of <b>99.95/100</b></li>
 </ul>
 
@@ -36,7 +33,6 @@
 <ul>
   <li>Time-series forecasting for industrial and clinical data</li>
   <li>LLM fine-tuning, evaluation and agentic pipelines</li>
-  <li>Kaggle competition solutions</li>
 </ul>
 
 <h3>🔗 Links</h3>
@@ -66,7 +62,7 @@
 
 ## 🏆 Kaggle Competitions
 
-All results are team results.
+Kaggle Competitions Expert: **4 silver / 2 bronze** (all team results).
 
 | Competition | Placement | Medal |
 |---|---:|---|
