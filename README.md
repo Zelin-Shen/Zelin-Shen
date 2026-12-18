@@ -8,7 +8,6 @@
 <a href="https://doi.org/10.1145/3777577.3777710"><img src="https://img.shields.io/badge/EI%20papers-2%20single--author-1F3A5F?style=flat-square" alt="2 single-author EI papers" /></a>
 <img src="https://img.shields.io/badge/Kaggle%20medals-4%20silver%20%7C%202%20bronze-CD7F32?style=flat-square" alt="4 silver, 2 bronze" />
 <img src="https://img.shields.io/badge/IELTS-7.0-2DD4BF?style=flat-square" alt="IELTS 7.0" />
-<img src="https://img.shields.io/badge/MSc%20applicant-2027-6366F1?style=flat-square" alt="MSc applicant 2027" />
 
 </div>
 
@@ -32,12 +31,12 @@
 </td>
 <td width="50%" valign="top">
 
-<h3>📍 Currently</h3>
+<h3>🔬 Research interests</h3>
 
 <ul>
-  <li>Applying for 2027 MSc programmes in Computer Science / Artificial Intelligence</li>
-  <li>Open to ML engineering, data science and research-engineering opportunities</li>
-  <li>Exploring LLM post-training, agents and time-series modelling for industrial data</li>
+  <li>Time-series forecasting for industrial and clinical data</li>
+  <li>LLM fine-tuning, evaluation and agentic pipelines</li>
+  <li>Kaggle competition solutions</li>
 </ul>
 
 <h3>🔗 Links</h3>
